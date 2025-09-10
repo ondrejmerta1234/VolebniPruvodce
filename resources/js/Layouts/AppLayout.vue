@@ -1,5 +1,6 @@
 <script setup>
 import { Head } from '@inertiajs/vue3';
+import { Link } from '@inertiajs/vue3';
 </script>
 
 <style>
@@ -82,7 +83,7 @@ line-height: normal;
   </Head>
     <div class="min-h-screen bg-gray-100">
       <header>
-        <p>Volební průvodce</p>
+        <Link href="/"><p>Volební průvodce</p></Link>
       </header>
   
       <main class="main_container">

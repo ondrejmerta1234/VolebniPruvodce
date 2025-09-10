@@ -26,7 +26,7 @@ const xPos = (props.results["Rightist"] - props.results["Leftist"] + 100) / 2;
 const yPos = (props.results["Libertarian"] - props.results["Authoritarian"] + 100) / 2;
 </script>    
 
-<style >
+<style>
 .opening {
   margin-top: 100px;
   text-align: center;

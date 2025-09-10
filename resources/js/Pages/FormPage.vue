@@ -2,7 +2,7 @@
 import AppLayout from '@/Layouts/AppLayout.vue';
 import { ref } from 'vue';
 import { router } from '@inertiajs/vue3';
-
+import Button from '@/Components/Button.vue';
 const questions = [
     'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J'
 ];
@@ -15,11 +15,13 @@ function nextQuestion(){
     answers.value[currentIndex.value] = currentAnswer.value;
     currentIndex.value++;
     currentAnswer.value = answers.value[currentIndex.value] ?? 0; //nastavi na 0 pokud neni odpoved
+    console.log(currentIndex.value);
 }
 function prevQuestion(){
     answers.value[currentIndex.value] = currentAnswer.value;
     currentIndex.value--;
     currentAnswer.value = answers.value[currentIndex.value] ?? 0; //nastavi na
+    console.log(currentIndex.value);
 }
 function submitForm(){
     answers.value[currentIndex.value] = currentAnswer.value;
@@ -28,7 +30,66 @@ function submitForm(){
 }
 </script>
 
-<style scoped>
+<style>
+
+.container{
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  gap: 20px;
+  width: 100%;
+  height: 91vh;
+  justify-content: center;
+}
+
+.form{
+  background: rgba(232, 232, 232, 0.80);
+  box-shadow: 0 4px 10px 5px rgba(0, 0, 0, 0.25), 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  width: fit-content;
+  height: fit-content;
+  padding: 20px;
+}
+
+.buttons{
+  display:flex;
+  justify-content: space-between;
+  width: 300px;
+  margin-top: 20px;
+}
+
+.radio-btn{
+  background: rgba(232, 232, 232, 0.80);
+  box-shadow: 0 4px 10px 5px rgba(0, 0, 0, 0.25), 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  padding: 10px 20px;
+  border-radius: 10px;
+  width: 230px;
+  cursor: pointer;
+  gap: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.A{
+  background: rgba(169, 247, 105, 0.50);
+}
+.B{
+  background: rgba(169, 247, 105, 0.10);
+}
+.D{
+  background: rgba(227, 29, 29, 0.10);
+}
+.E{
+  background: rgba(227, 29, 29, 0.50);
+}
+
 
 </style>
 
@@ -37,61 +98,64 @@ function submitForm(){
 <template>
     <AppLayout>
 
-    <div class="w-full max-w-lg">
-      <p class="mb-2 font-semibold">Otázka {{ currentIndex + 1 }} / {{ questions.length }}</p>
-      <div class="mb-4">
+    <div class="container">
+      <div class="form">
+        <p class="mb-2 font-semibold">Otázka {{ currentIndex + 1 }} / {{ questions.length }}</p>
+      <div class="mb-4 text-lg font-bold">
         {{ questions[currentIndex] }}
-        {{ currentAnswer }}
       </div>
-
-      <div class="flex gap-4">
-    <label>
+    <label class="radio-btn A">
       <input type="radio" v-model="currentAnswer" :value="2" />
       Silně souhlasím 
     </label>
-    <label>
-      <input type="radio" v-model="currentAnswer" :value="1" />
+    <label class="radio-btn B">
+      <input  type="radio" v-model="currentAnswer" :value="1" />
       Souhlasím 
     </label>
-    <label>
-      <input type="radio" v-model="currentAnswer" :value="0" />
-      Neutrální 
+    <label class="radio-btn C">
+      <input  type="radio" v-model.number="currentAnswer" :value="0" />
+      Neutrální  
     </label>
-    <label>
-      <input type="radio" v-model="currentAnswer" :value="-1" />
+    <label class="radio-btn D">
+      <input  type="radio" v-model="currentAnswer" :value="-1" />
       Nesouhlasím 
     </label>
-    <label>
-      <input type="radio" v-model="currentAnswer" :value="-2" />
+    <label class="radio-btn E">
+      <input  type="radio" v-model="currentAnswer" :value="-2" />
       Silně nesouhlasím
     </label>
-  </div>
+ 
 
-      <div class="flex justify-between">
-        <Button
-                    v-if="currentIndex > 0"
-                    @click="prevQuestion"
-                    variant="secondary"
-                >
-                    Předchozí
-                </Button>
+    <div class="buttons">
+<!-- The Button component causes the nextQuestion or prevQuestion function to be called twice when clicked. The reason for this behavior is currently unknown. -->
+  <button
+    v-if="currentIndex > 0"
+    @click="prevQuestion"
+    class="btn btn-secondary"
+    type="button"
+  >
+    Zpět
+  </button>
 
-                <Button
-                    v-if="currentIndex < questions.length - 1"
-                    @click="nextQuestion"
-                    variant="primary"
-                >
-                    Další
-                </Button>
+  <button
+    v-if="currentIndex < questions.length - 1"
+    @click="nextQuestion"
+    class="btn btn-secondary"
+    type="button"
+  >
+    Další
+  </button>
 
-                <Button
-                    v-else
-                    @click="submitForm"
-                    variant="success"
-                >
-                    Odeslat
-                </Button>
-      </div>
+  <button
+    v-else
+    @click="submitForm"
+    class="btn btn-primary"
+    type="button"
+  >
+    Odeslat
+  </button>
+</div>
+    </div>
     </div>
     </AppLayout>
 </template>
