@@ -98,10 +98,7 @@ position: relative;
 width: 60%;
 margin: auto;
 }
-.ANO
-{
-  background: rgba(215, 233, 240, 0.45);
-}
+
 .party p
 {
   text-align: left;
@@ -137,6 +134,10 @@ font-weight: 400;
 .PRISAHA
 {
   background: rgba(150, 217, 243, 0.38);
+}
+.ANO
+{
+  background: rgba(215, 233, 240, 0.45);
 }
 
 .opening img{
@@ -228,7 +229,7 @@ font-weight: 400;
           <p>
             ANO 2011 je politické hnutí vedené Andrejem Babišem, založené v roce 2011. Strana se profiluje jako pro-obyvatelská, pragmatická a orientovaná na efektivní řízení státu, s důrazem na ekonomickou stabilitu a podnikatelské prostředí. V programových otázkách často klade důraz na nižší byrokracii, podporu podnikání a veřejné služby.
           </p>
-          <a href=""><h3 class="vol_prg">Volební program ⮕</h3></a>
+          <a href="https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf"><h3 class="vol_prg">Volební program ⮕</h3></a>
         </div>
         <div class="party STAN">
           <h3>STAN</h3>
@@ -236,7 +237,7 @@ font-weight: 400;
             Jejich program se zaměřuje na zodpovědné hospodaření, kvalitní veřejné služby a proevropskou orientaci .
             STAN se profiluje jako středopravicová strana s důrazem na efektivitu státní správy, digitální transformaci a ochranu životního prostředí.
           </p>
-          <a href=""><h3 class="vol_prg">Volební program ⮕</h3></a>
+          <a href="https://www.starostove.cz/dobry-program-detailne"><h3 class="vol_prg">Volební program ⮕</h3></a>
         </div>
         <div class="party STACILO">
           <h3>STAČILO!</h3>

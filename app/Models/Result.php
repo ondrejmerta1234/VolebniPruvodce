@@ -18,8 +18,10 @@ class Result extends Model
         "Přísaha" => [0, -2, 1, 2, -1, 0, 1, -2, 2, -1],
         "Stačilo!" => [-2, 1, 0, 2, -1, -2, 1, 0, 2, -1],
         "Motoristé sobě" => [1, -1, 2, 0, -2, 1, -1, 2, 0, -2],
-        "Česká republika na 1. místě!" => [2, 0, -1, 1, -2, 2, 0, -1, 1, -2],
-        "Volt Česko" => [-1, 2, 1, 0, -2, -1, 2, 1, 0, -2]
+        "Authoritarian" => [2, 2, 2, 2, 2, 2, 2, 2, 2, 2],
+        "Libertarian" => [-2, -2, -2, -2, -2, -2, -2, -2, -2, -2],
+        "Leftist" => [-2, -1, 0, 1, 2, -2, -1, 0, 1, 2],
+        "Rightist" => [2, 1, 0, -1, -2, 2, 1, 0, -1, -2]
     ];
 
     public function __construct($answers = [])
@@ -38,8 +40,10 @@ class Result extends Model
             "Přísaha" => 0,
             "Stačilo!" => 0,
             "Motoristé sobě" => 0,
-            "Česká republika na 1. místě!" => 0,
-            "Volt Česko" => 0
+            "Authoritarian" => 0,
+            "Libertarian" => 0,
+            "Leftist" => 0,
+            "Rightist" => 0
         ];
 
         foreach($this->parties_answers as $party => $party_answers) {
