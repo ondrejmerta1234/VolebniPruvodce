@@ -3,7 +3,7 @@ import AppLayout from '@/Layouts/AppLayout.vue';
 import { Link } from '@inertiajs/vue3';
 </script>
 
-<style>
+<style scoped>
 
 .opening{
   margin-top: 100px;
@@ -244,14 +244,14 @@ font-weight: 400;
           <p>
             STAČILO! je levicové a národně orientované hnutí vedené Kateřinou Konečnou. Hnutí se profiluje jako alternativa k tradičním stranám, podporuje ekonomickou suverenitu, ochranu tradičních hodnot, sociální podporu a kritiku EU a NATO. Dále prosazuje restriktivní migrační politiku a podporu partnerství s vybranými státy mimo EU - především Rusko a Čínu
           </p>
-          <a href=""><h3 class="vol_prg">Volební program ⮕</h3></a>
+          <a href="https://www.stacilo.cz/wp-content/uploads/2025/04/stacilo-politicka-deklarace.pdf"><h3 class="vol_prg">Volební program ⮕</h3></a>
         </div>
         <div class="party MOTORISTE">
           <h3>MOTORISTÉ SOBĚ</h3>
           <p>
             Motoristé sobě je pravicová strana, která se zaměřuje na ochranu práv motoristů, zjednodušení byrokracie a nižší daně. Hnutí je protiimigrační, euroskeptické a konzervativní a zároveň podporuje reformy ve školství, zdravotnictví a důchodovém systému.
           </p>
-          <a href=""><h3 class="vol_prg">Volební program ⮕</h3></a>
+          <a href="https://motoristesobe.cz/program2025"><h3 class="vol_prg">Volební program ⮕</h3></a>
         </div>
     </div>
     <div class="grid-item">
@@ -260,28 +260,28 @@ font-weight: 400;
           <p>
             SPOLU je volební koalice složená z ODS, KDU-ČSL a TOP 09. Koalice se profiluje jako proevropská, protržní a konzervativní. V programových otázkách klade důraz na ekonomickou stabilitu, podporu podnikání a zajištění kvalitních veřejných služeb.
           </p>
-          <a href=""><h3 class="vol_prg">Volební program ⮕</h3></a>
+          <a href="https://spolu25.cz/program"><h3 class="vol_prg">Volební program ⮕</h3></a>
         </div>
         <div class="party PIRATI">
           <h3>Piráti a Zelení</h3>
           <p>
             Piráti a Zelení spojili síly pro volby do Poslanecké sněmovny 2025. Toto spojenectví kombinuje progresivní přístupy Pirátů s environmentálními a sociálními hodnotami Zelených. Cílem je nabídnout voličům moderní, transparentní a ekologicky odpovědnou politiku.
           </p>
-          <a href=""><h3 class="vol_prg">Volební program ⮕</h3></a>
+          <a href="https://nakopnemeto.pirati.cz/program/"><h3 class="vol_prg">Volební program ⮕</h3></a>
         </div>
         <div class="party SPD">
           <h3>SPD</h3>
           <p>
             SPD je politické hnutí založené Tomiem Okamurou. Profiluje se jako nacionalistické a protiimigrační, podporuje přímou demokracii prostřednictvím referend a kritizuje EU a NATO. Hnutí prosazuje restriktivní migrační politiku a ochranu tradičních hodnot.
           </p>
-          <a href=""><h3 class="vol_prg">Volební program ⮕</h3></a>
+          <a href="https://spd.cz/"><h3 class="vol_prg">Volební program ⮕</h3></a>
         </div>
         <div class="party PRISAHA">
           <h3>PŘÍSAHA</h3>
           <p>
             Přísaha je politické hnutí založené v roce 2021 bývalým ředitelem Útvaru pro odhalování organizovaného zločinu (ÚOOZ) Robertem Šlachtou. Profiluje se jako proti-korupční a euroskeptické hnutí zaměřené na zefektivnění státní správy a ochranu práv občanů. 
           </p>
-          <a href=""><h3 class="vol_prg">Volební program ⮕</h3></a>
+          <a href="https://www.prisaha.cz/volebni-program"><h3 class="vol_prg">Volební program ⮕</h3></a>
         </div>
     </div>
 

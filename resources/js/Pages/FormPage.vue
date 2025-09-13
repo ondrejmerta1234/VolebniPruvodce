@@ -30,7 +30,7 @@ function submitForm(){
 }
 </script>
 
-<style>
+<style scoped>
 
 .container{
   margin-left: auto;

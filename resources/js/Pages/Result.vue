@@ -26,7 +26,7 @@ const xPos = (props.results["Rightist"] - props.results["Leftist"] + 100) / 2;
 const yPos = (props.results["Libertarian"] - props.results["Authoritarian"] + 100) / 2;
 </script>    
 
-<style>
+<style scoped>
 .opening {
   margin-top: 100px;
   text-align: center;
@@ -42,11 +42,10 @@ const yPos = (props.results["Libertarian"] - props.results["Authoritarian"] + 10
   padding-bottom: 50px;
   text-align: center;
 }
-.grid-item:first-child {
+.grid-item{
   display: flex;
   flex-direction: column; /* Obsah bude uspořádán vertikálně */
   align-items: center; /* Horizontální zarovnání na střed */
-  justify-content: center; /* Vertikální zarovnání na střed */
 }
 
 
@@ -128,6 +127,8 @@ box-shadow: 0 4px 10px 5px rgba(0, 0, 0, 0.1);
       <div class="grid-container">
       <div class="grid-item">
           <h2>Shoda se stranami:</h2>
+          <br>
+          <p>Výsledky jsou pouze orientační. Názory stran vycházejí výhradně z jejich oficiálních volebních programů a prohlášení.</p>
             <template v-for="(result, index) in results" :key="index">
               <div
                 v-if="!excludedParties.includes(index)"
@@ -141,6 +142,8 @@ box-shadow: 0 4px 10px 5px rgba(0, 0, 0, 0.1);
       </div>
       <div class="grid-item">
         <h2>Politický kompas:</h2>
+        <br>
+        <p>Vaše pozice vychází pouze z vašich odpovědí a interpretace dat, výsledky jsou orientační.</p>
         <div class="canvas">
           <div class="axis-x"></div>
           <div class="axis-y"></div>
