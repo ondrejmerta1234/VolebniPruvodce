@@ -4,7 +4,23 @@ import { ref } from 'vue';
 import { router } from '@inertiajs/vue3';
 import Button from '@/Components/Button.vue';
 const questions = [
-    'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J'
+  "Česká vláda by měla zpřísnit azylovou a návratovou politiku vůči nelegálním migrantům.",
+  "Česká republika by měla podporovat Ukrajinu více než dosud (humanitárně, ekonomicky či vojensky).",
+  "Volební právo občanů by mělo zahrnovat možnost celostátního referenda o zásadních otázkách jako členství v EU či přijetí eura.",
+  "Daně by se měly snížit pro občany i pro podniky, i kdyby to znamenalo kratší dobu dosažení vyrovnaného rozpočtu.",
+  "Stát by měl více zasahovat do cen energií, případně regulovat trh s nimi, aby byly pro občany dostupnější.",
+  "Energetická soběstačnost a výroba elektřiny by měly mít prioritu, i když to znamená provést rozsáhlé investice do jaderných či jiných velkých technologických projektů.",
+  "Česká vláda by měla zavést rovnou daňovou sazbu pro občany i firmy.",
+  "Věk odchodu do důchodu by neměl být dále zvyšován.",
+  "Stát by měl důrazněji bojovat proti korupci – tvrdší tresty a konfiskace majetku korupčních činitelů.",
+  "Investice do infrastruktury (silnice, dálnice, železnice) by měly být prioritou před sociálními výdaji.",
+  "ČR by měla přijmout euro v nejbližších letech, aby se prohloubila ekonomická integrace s EU.",
+  "Vláda by měla více regulovat trh s bydlením (např. ceny nájmů, bytová výstavba, ochrana nájemníků).",
+  "Zdravotnictví by mělo být plně financováno ze státního rozpočtu a zdravotní péče by měla být bezplatná pro všechny.",
+  "Česká vláda by měla více podporovat umělou inteligenci a technologické inovace jako klíč k budoucí konkurenceschopnosti.",
+  "Výdaje na obranu – ČR by měla zvyšovat své vojenské výdaje alespoň na 2 % HDP a posilovat armádu v rámci NATO.",
+  "Minimální mzda by měla být každoročně automaticky zvyšována podle inflace.",
+  "Český stát by měl posílit regulaci médií a sociálních sítí, aby bránil šíření dezinformací."
 ];
 
 const answers = ref([]); 
@@ -41,7 +57,7 @@ function submitForm(){
   padding: 20px;
   gap: 20px;
   width: 100%;
-  height: 91vh;
+  height: 110vh;
   justify-content: center;
 }
 
@@ -89,6 +105,10 @@ function submitForm(){
 .E{
   background: rgba(227, 29, 29, 0.50);
 }
+.quest{
+  max-width: 400px;
+  text-align: center;
+}
 
 
 </style>
@@ -101,7 +121,7 @@ function submitForm(){
     <div class="container">
       <div class="form">
         <p class="mb-2 font-semibold">Otázka {{ currentIndex + 1 }} / {{ questions.length }}</p>
-      <div class="mb-4 text-lg font-bold">
+      <div class=" quest mb-4 text-lg font-bold">
         {{ questions[currentIndex] }}
       </div>
     <label class="radio-btn A">
