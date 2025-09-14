@@ -10,7 +10,6 @@ const questions = [
   "Daně by se měly snížit pro občany i pro podniky, i kdyby to znamenalo kratší dobu dosažení vyrovnaného rozpočtu.",
   "Stát by měl více zasahovat do cen energií, případně regulovat trh s nimi, aby byly pro občany dostupnější.",
   "Energetická soběstačnost a výroba elektřiny by měly mít prioritu, i když to znamená provést rozsáhlé investice do jaderných či jiných velkých technologických projektů.",
-  "Česká vláda by měla zavést rovnou daňovou sazbu pro občany i firmy.",
   "Věk odchodu do důchodu by neměl být dále zvyšován.",
   "Stát by měl důrazněji bojovat proti korupci – tvrdší tresty a konfiskace majetku korupčních činitelů.",
   "Investice do infrastruktury (silnice, dálnice, železnice) by měly být prioritou před sociálními výdaji.",

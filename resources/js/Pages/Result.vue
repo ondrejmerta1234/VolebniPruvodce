@@ -13,7 +13,7 @@ const partyColors = {
   "STAN": "rgba(215, 32, 121, 0.38)",
   "Stačilo!": "rgba(236, 109, 109, 0.38)",
   "Motoristé sobě": "rgba(101, 173, 241, 0.38)",
-  "Piráti a Zelení": "rgba(231, 227, 118, 0.38)",
+  "Piráti": "rgba(231, 227, 118, 0.38)",
   "SPD": "rgba(98, 194, 231, 0.38)",
   "Přísaha": "rgba(150, 217, 243, 0.38)",
   "ANO 2011": "rgba(215, 233, 240, 0.45)"
