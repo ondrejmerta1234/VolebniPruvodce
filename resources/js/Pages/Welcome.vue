@@ -263,7 +263,7 @@ font-weight: 400;
           <a href="https://spolu25.cz/program"><h3 class="vol_prg">Volební program ⮕</h3></a>
         </div>
         <div class="party PIRATI">
-          <h3>Piráti a Zelení</h3>
+          <h3>Piráti</h3>
           <p>
             Piráti a Zelení spojili síly pro volby do Poslanecké sněmovny 2025. Toto spojenectví kombinuje progresivní přístupy Pirátů s environmentálními a sociálními hodnotami Zelených. Cílem je nabídnout voličům moderní, transparentní a ekologicky odpovědnou politiku.
           </p>
