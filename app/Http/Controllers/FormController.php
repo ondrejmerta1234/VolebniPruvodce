@@ -14,7 +14,7 @@ class FormController extends Controller
         $result = new Result($questions);
 
         $results = $result->calculateResults();
-        $request->session()->flash('results', $results);
-        return redirect('/result');
+        $request->session()->flash('results', $results); //data in FLASH session are stored only for the next request
+        return redirect('/result'); //next request will be GET /result and data will be read from session
     }
 }

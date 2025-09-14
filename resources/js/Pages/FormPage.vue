@@ -31,13 +31,14 @@ function nextQuestion(){
     answers.value[currentIndex.value] = currentAnswer.value;
     currentIndex.value++;
     currentAnswer.value = answers.value[currentIndex.value] ?? 0; //nastavi na 0 pokud neni odpoved
-    console.log(currentIndex.value);
+//  console.log(currentIndex.value);
 }
 function prevQuestion(){
     answers.value[currentIndex.value] = currentAnswer.value;
+    if(currentIndex.value === 0) return; //nepusti index pod 0
     currentIndex.value--;
     currentAnswer.value = answers.value[currentIndex.value] ?? 0; //nastavi na
-    console.log(currentIndex.value);
+   // console.log(currentIndex.value);
 }
 function submitForm(){
     answers.value[currentIndex.value] = currentAnswer.value;
@@ -149,7 +150,6 @@ function submitForm(){
     <div class="buttons">
 <!-- The Button component causes the nextQuestion or prevQuestion function to be called twice when clicked. The reason for this behavior is currently unknown. -->
   <button
-    v-if="currentIndex > 0"
     @click="prevQuestion"
     class="btn btn-secondary"
     type="button"

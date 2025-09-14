@@ -6,18 +6,18 @@ use Illuminate\Support\Facades\Route;
 use Inertia\Inertia;
 use App\Http\Controllers\FormController;
 
-Route::get('/', function () {
+Route::get('/', function () { // Welcome page
     return Inertia::render('Welcome', );
 });
 
-Route::get('/form', function () {
+Route::get('/form', function () { // Display the form
     return Inertia::render('FormPage');
 });
 
-Route::post('/form', [FormController::class, 'submit']);
+Route::post('/form', [FormController::class, 'submit']); // Handle form submission
 
-Route::get('/result', function () {
-    $array = session('results',[]);
+Route::get('/result', function () { // Display results
+    $array = session('results',[]); //results are stored in FLASH session by FormController
     return Inertia::render('Result', ['results' => $array]);
 });
 
